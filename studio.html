@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design studio | Jaagriti's Concepts</title>
+<meta name="description" content="Try bed cover and cushion patterns on a bed, then order the design on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="studio">
+<main id="main">
+<section class="sec pg">
+  <h1 class="rv">Design studio</h1>
+  <p class="lead rv">Try our real bed cover prints and cushion covers on a bed, and pick a wall colour. When it looks right, download the picture or send the design to us.</p>
+  <div class="studio">
+    <div id="scene" class="static rv"></div>
+    <div class="panel rv">
+      <div class="field"><span>Wall: <b id="nm-wall"></b></span><div class="picks" data-g="wall"></div></div>
+      <div class="field"><span>Bed cover: <b id="nm-cover"></b></span><div class="picks" data-g="cover"></div></div>
+      <div class="field"><span>Cushion cover: <b id="nm-cush"></b></span><div class="picks" data-g="cush"></div></div>
+      <div class="field"><span>Number of cushions</span><div class="stepper"><button type="button" id="minus" aria-label="Fewer cushions">−</button><output id="qty">3</output><button type="button" id="plus" aria-label="More cushions">+</button></div></div>
+      <p class="sum" id="sum"></p>
+      <div class="cta"><a class="btn" id="order" href="#" target="_blank" rel="noopener">Order this design</a><button class="btn btn-ghost" id="dl" type="button">Download picture</button></div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

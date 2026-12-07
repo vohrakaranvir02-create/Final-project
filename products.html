@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection | Jaagriti's Concepts</title>
+<meta name="description" content="Bed covers up to Rs 3,799 and cushion covers a flat Rs 600 in prints you will love.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="products">
+<main id="main">
+<section class="sec pg">
+  <h1 class="rv">The collection</h1>
+  <p class="lead rv">Bed covers go up to ₹3,799. Cushion covers are a flat ₹600 each. Tap a photo to see it larger and the heart to save a design, then send all your picks on WhatsApp in one go.</p>
+  <div class="toolbar rv">
+    <div class="filters" role="group" aria-label="Filter products"><button class="chip on" data-f="all">All</button><button class="chip" data-f="bed">Bed covers</button><button class="chip" data-f="cushion">Cushion covers</button></div>
+    <input id="search" type="search" placeholder="Search a pattern" aria-label="Search products">
+    <select id="sort" aria-label="Sort products"><option value="f">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="rv in"><button class="btn" id="more" type="button" hidden>Show more</button></p>
+  <p class="empty" id="empty" hidden>No design matches that. Try another word.</p>
+  <p class="note">Photos are of our actual pieces. Colours can look slightly different on different screens.</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

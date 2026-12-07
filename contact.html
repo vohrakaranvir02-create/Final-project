@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Jaagriti's Concepts</title>
+<meta name="description" content="Order or ask a question. WhatsApp +91 89292 63232, Delhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+<main id="main">
+<section class="sec pg">
+  <h1 class="rv">Order or ask a question</h1>
+  <p class="lead rv">Fill this in and it opens WhatsApp with your message ready to send.</p>
+  <div class="contact">
+    <form id="form" class="rv" novalidate>
+      <label>Your name<input id="fname" required autocomplete="name"></label>
+      <label>What do you need?<select id="fitem"><option>Bed cover</option><option>Cushion covers</option><option>Bed cover and cushions</option><option>Something else</option></select></label>
+      <label>Message<textarea id="fmsg" rows="4" placeholder="Bed size, colour, delivery area"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+    <aside class="info rv"><h3>Reach us</h3>
+      <p><a href="tel:+918929263232">+91 89292 63232</a></p>
+      <p><a href="https://wa.me/918929263232" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <p>Delhi, India</p></aside>
+  </div>
+</section>
+<section class="sec alt">
+  <h2 class="rv">Questions people ask</h2>
+  <div class="faq">
+    <details class="rv"><summary>How do I order?</summary><p>Send us a message on WhatsApp with the designs you like. You can also save designs with the heart on the collection page and send them all at once.</p></details>
+    <details class="rv"><summary>What sizes are available?</summary><p>Tell us your bed size and we will confirm what we have.</p></details>
+    <details class="rv"><summary>Do you deliver?</summary><p>We are based in Delhi. Message us your area and we will tell you about delivery.</p></details>
+    <details class="rv"><summary>What do the prices mean?</summary><p>Bed covers go up to ₹3,799 and cushion covers are a flat ₹600 each. The final price is confirmed on WhatsApp.</p></details>
+  </div>
+  <iframe class="map rv" title="Map of Delhi" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=76.95%2C28.45%2C77.45%2C28.80&amp;layer=mapnik"></iframe>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
